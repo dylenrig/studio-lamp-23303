@@ -1,0 +1,82 @@
+{
+  "blender": "4.5.18 LTS",
+  "source": "Studio-Lamp.blend",
+  "sha256": "77576b8c06855d879fc73f705692a9b345f1582f0bf50b98825d36a6637c8aa9",
+  "opened": true,
+  "objects": 144,
+  "meshes": 132,
+  "materials": 8,
+  "curves": 1,
+  "bevels": 118,
+  "native_modifiers": 238,
+  "constraints": 4,
+  "external_dependencies": [],
+  "embedded_scripts": 0,
+  "default": {
+    "angles": [
+      -20.0,
+      97.0,
+      -94.0
+    ],
+    "elbow_mm": [
+      -102.612,
+      0.0,
+      269.491
+    ],
+    "head_mm": [
+      113.698,
+      0.0,
+      319.43
+    ],
+    "rim_mm": [
+      156.092,
+      0.0,
+      180.766
+    ],
+    "table_aim_mm": [
+      211.357,
+      0.0,
+      0.0
+    ],
+    "link_lengths_mm": [
+      224.0,
+      222.0,
+      145.0
+    ]
+  },
+  "refocused": {
+    "angles": [
+      -20.0,
+      103.0,
+      -77.0
+    ],
+    "elbow_mm": [
+      -102.612,
+      0.0,
+      269.491
+    ],
+    "head_mm": [
+      117.733,
+      0.0,
+      296.546
+    ],
+    "rim_mm": [
+      102.576,
+      0.0,
+      152.34
+    ],
+    "table_aim_mm": [
+      86.564,
+      0.0,
+      0.0
+    ],
+    "link_lengths_mm": [
+      224.0,
+      222.0,
+      145.0
+    ]
+  },
+  "shade_request_minus60_clamped_to": -70.0,
+  "mechanical_dial_90deg": "passed",
+  "restore": "passed"
+}
